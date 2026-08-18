@@ -1,0 +1,68 @@
+import { Collection } from '../types';
+
+export const collections: Collection[] = [
+  {
+    id: 'lighting',
+    name: 'Lighting',
+    slug: 'lighting',
+    description: 'Sculptural forms that cast warmth and shadow',
+    image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=1000&auto=format&fit=crop&q=85',
+    heroImage: 'https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=2000&auto=format&fit=crop&q=85',
+  },
+  {
+    id: 'ceramics',
+    name: 'Ceramics',
+    slug: 'ceramics',
+    description: 'Handcrafted vessels shaped by patient hands',
+    image: 'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1000&auto=format&fit=crop&q=85',
+    heroImage: 'https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=2000&auto=format&fit=crop&q=85',
+  },
+  {
+    id: 'furniture',
+    name: 'Furniture',
+    slug: 'furniture',
+    description: 'Timeless pieces built for generations',
+    image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1000&auto=format&fit=crop&q=85',
+    heroImage: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=2000&auto=format&fit=crop&q=85',
+  },
+  {
+    id: 'textiles',
+    name: 'Textiles',
+    slug: 'textiles',
+    description: 'Tactile warmth woven from pure natural fibers',
+    image: 'https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1000&auto=format&fit=crop&q=85',
+    heroImage: 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=2000&auto=format&fit=crop&q=85',
+  },
+  {
+    id: 'objects',
+    name: 'Objects & Vases',
+    slug: 'objects',
+    description: 'Quiet statements for surfaces and shelves',
+    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1000&auto=format&fit=crop&q=85',
+    heroImage: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=2000&auto=format&fit=crop&q=85',
+  },
+  {
+    id: 'seasonal',
+    name: 'Seasonal Collection',
+    slug: 'seasonal',
+    description: 'Reflective designs crafted for transition and calm',
+    image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?w=1000&auto=format&fit=crop&q=85',
+    heroImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=2000&auto=format&fit=crop&q=85',
+  },
+  {
+    id: 'new',
+    name: 'New Arrivals',
+    slug: 'new',
+    description: 'The latest expressions from our Nordic studio',
+    image: 'https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=1000&auto=format&fit=crop&q=85',
+    heroImage: 'https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=2000&auto=format&fit=crop&q=85',
+  },
+  {
+    id: 'gifts',
+    name: 'Curated Gifts',
+    slug: 'gifts',
+    description: 'Enduring keepsakes for cherished spaces',
+    image: 'https://images.unsplash.com/photo-1544457070-4cd773b4d71e?w=1000&auto=format&fit=crop&q=85',
+    heroImage: 'https://images.unsplash.com/photo-1534349762230-e0cadf78f5da?w=2000&auto=format&fit=crop&q=85',
+  },
+];
